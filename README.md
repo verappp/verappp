@@ -25,4 +25,4 @@ const oilHub = {
   building: ["Open vPMO", "JIJE Forum"],
 };
 ```
-이노베이션포럼 AX 연구회 PoC 프로젝트 목록
+[이노베이션포럼 AX 연구회 PoC 프로젝트 목록](https://github.com/verappp/ainno_Project)
