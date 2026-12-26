@@ -1,5 +1,3 @@
-<img src="profile.svg" align="right" width="270" alt="사람과 현장을 잇는 허브">
-
 # 함께 만드는 OIL 허브 🤝
 
 **AX Consultant · Public Project PMO**
